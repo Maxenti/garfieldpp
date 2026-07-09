@@ -1,0 +1,198 @@
+[field-job] host=b9p12p4918.cern.ch
+[field-job] pwd=/pool/condor/dir_328976
+[field-job] exe=/afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_muon_scan_micro/build/field_debug_visualizer
+[field-job] gas_name=arco2_85_15
+[field-job] gas_file=/afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_muon_scan_micro/gas_cache/arco2_85_15.gas
+[field-job] geometry_name=idea_cells_3x3
+[field-job] sense_voltage_V=1000
+[field-job] field_voltage_V=-300
+[field-job] output_dir=/afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_muon_scan_micro/OUT/field_debug/seed_replay_from_catalog_test/seed_batches/batch_00095_00095
+[field-job] run_tag=seed_replay_from_catalog_test__seedbatch_00095_00095
+[field-job] threads=1 events=1
+[field-job] n_radial_samples=600 radial_rmax_cm=0.8
+[field-job] field_thresholds_kvcm=20\,30\,40\,50
+[field-job] draw_avalanche_lines=1
+[field-job] max_plotted_avalanche_seeds=8
+[field-job] single_electron_avalanche=0
+[field-job] seed_x_cm=0.005
+[field-job] seed_y_cm=0.0
+[field-job] seed_z_cm=0.0
+[field-job] seed_t_ns=0.0
+[field-job] seed_energy_eV=0.1
+[field-job] seed_dx=-1.0
+[field-job] seed_dy=0.0
+[field-job] seed_dz=0.0
+[field-job] seed_catalog_only=0
+[field-job] seed_catalog_filename=seed_catalog.jsonl
+[field-job] seed_catalog_input=/afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_muon_scan_micro/OUT/field_debug/seed_catalog_test/seed_catalog.jsonl
+[field-job] seed_start_idx=95
+[field-job] seed_count=1
+[field-job] export_avalanche_endpoints=1
+[field-job] export_avalanche_collisions=1
+[field-job] export_avalanche_drift_lines=1
+[field-job] avalanche_endpoints_filename=avalanche_endpoints.csv
+[field-job] avalanche_collisions_filename=avalanche_collisions.jsonl
+[field-job] avalanche_drift_lines_filename=avalanche_drift_lines.jsonl
+[field-job] avalanche_export_micro_only=1
+[field-job] no_json_summary=0
+[field-job] export_note=current JSONL contains run/event/geometry/electron headers plus electron_point records with local field and potential payloads
+[field-job] export_note=current drift-line JSONL contains drift_line_header and drift_line_point records from ViewDrift
+[field-job] command= /afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_muon_scan_micro/build/field_debug_visualizer --gas-file /afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_muon_scan_micro/gas_cache/arco2_85_15.gas --gas-name arco2_85_15 --geometry-name idea_cells_3x3 --sense-voltage-V 1000 --x0-cm -0.8 --y0-cm 0.0 --z0-cm 0.0 --dx 1 --dy 0 --dz 0 --track-length-cm 1.6 --outer-radius-cm 5.0 --half-length-cm 5.0 --sensor-radius-cm 5.0 --output-dir /afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_muon_scan_micro/OUT/field_debug/seed_replay_from_catalog_test/seed_batches/batch_00095_00095 --run-tag seed_replay_from_catalog_test__seedbatch_00095_00095 --view-radius-cm 2.0 --n-field-samples 300 --events 1 --threads 1 --mt --max-plotted-electrons 120 --n-field-line-seeds 28 --field-line-max-steps 2500 --field-line-step-cm 0.01 --n-radial-samples 600 --radial-rmax-cm 0.8 --field-thresholds-kvcm 20\\\,30\\\,40\\\,50 --max-plotted-avalanche-seeds 8 --seed-x-cm 0.005 --seed-y-cm 0.0 --seed-z-cm 0.0 --seed-t-ns 0.0 --seed-energy-eV 0.1 --seed-dx -1.0 --seed-dy 0.0 --seed-dz 0.0 --seed-catalog-filename seed_catalog.jsonl --seed-start-idx 95 --seed-count 1 --avalanche-endpoints-filename avalanche_endpoints.csv --avalanche-collisions-filename avalanche_collisions.jsonl --avalanche-drift-lines-filename avalanche_drift_lines.jsonl --field-voltage-V -300 --no-radial-profiles --draw-avalanche-lines --seed-catalog-input /afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_muon_scan_micro/OUT/field_debug/seed_catalog_test/seed_catalog.jsonl --export-avalanche-endpoints --export-avalanche-collisions --export-avalanche-drift-lines --avalanche-export-micro-only --verbose
+[field-debug] seed-replay mode enabled, input=/afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_muon_scan_micro/OUT/field_debug/seed_catalog_test/seed_catalog.jsonl seed_start_idx=95 seed_count=1
+MediumMagboltz::LoadGasFile:
+    Reading file /afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_muon_scan_micro/gas_cache/arco2_85_15.gas.
+    Version 13.
+    Gas composition set to Ar/CO2 (85/15).
+ComponentAnalyticField::AddReadout: Readout group sense_r1_c1 already exists.
+ComponentAnalyticField::AddReadout:
+    Readout group sense_r1_c1 comprises:
+      1 wire
+ComponentAnalyticField::AddReadout: Readout group sense_r0_c0 already exists.
+ComponentAnalyticField::AddReadout:
+    Readout group sense_r0_c0 comprises:
+      1 wire
+ComponentAnalyticField::AddReadout: Readout group sense_r0_c1 already exists.
+ComponentAnalyticField::AddReadout:
+    Readout group sense_r0_c1 comprises:
+      1 wire
+ComponentAnalyticField::AddReadout: Readout group sense_r0_c2 already exists.
+ComponentAnalyticField::AddReadout:
+    Readout group sense_r0_c2 comprises:
+      1 wire
+ComponentAnalyticField::AddReadout: Readout group sense_r1_c0 already exists.
+ComponentAnalyticField::AddReadout:
+    Readout group sense_r1_c0 comprises:
+      1 wire
+ComponentAnalyticField::AddReadout: Readout group sense_r1_c2 already exists.
+ComponentAnalyticField::AddReadout:
+    Readout group sense_r1_c2 comprises:
+      1 wire
+ComponentAnalyticField::AddReadout: Readout group sense_r2_c0 already exists.
+ComponentAnalyticField::AddReadout:
+    Readout group sense_r2_c0 comprises:
+      1 wire
+ComponentAnalyticField::AddReadout: Readout group sense_r2_c1 already exists.
+ComponentAnalyticField::AddReadout:
+    Readout group sense_r2_c1 comprises:
+      1 wire
+ComponentAnalyticField::AddReadout: Readout group sense_r2_c2 already exists.
+ComponentAnalyticField::AddReadout:
+    Readout group sense_r2_c2 comprises:
+      1 wire
+Field summary
+  geometry       : idea_cells_3x3
+  gas            : arco2_85_15
+  gas file       : /afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_muon_scan_micro/gas_cache/arco2_85_15.gas
+  sense V        : 1000
+  field V        : -300
+  n wires        : 25
+  probe (x,y)    : (0.0010815, 0) cm
+  |E| @ probe    : 112958 V/cm
+  potential      : 994.04 V
+  status         : 0
+  safe track ok  : true
+  safe entry     : (-0.8, 0, 0) cm
+  safe exit      : (0.8, 0, 0) cm
+  safe length    : 1.6 cm
+  wire           : name=sense_r1_c1 role=sense preset=20um_tungsten_0p3um_gold x_cm=0 y_cm=0 V=1000 outer_radius_cm=0.00103
+  wire           : name=sense_r0_c0 role=sense preset=20um_tungsten_0p3um_gold x_cm=-1.3 y_cm=-1.3 V=1000 outer_radius_cm=0.00103
+  wire           : name=sense_r0_c1 role=sense preset=20um_tungsten_0p3um_gold x_cm=0 y_cm=-1.3 V=1000 outer_radius_cm=0.00103
+  wire           : name=sense_r0_c2 role=sense preset=20um_tungsten_0p3um_gold x_cm=1.3 y_cm=-1.3 V=1000 outer_radius_cm=0.00103
+  wire           : name=sense_r1_c0 role=sense preset=20um_tungsten_0p3um_gold x_cm=-1.3 y_cm=0 V=1000 outer_radius_cm=0.00103
+  wire           : name=sense_r1_c2 role=sense preset=20um_tungsten_0p3um_gold x_cm=1.3 y_cm=0 V=1000 outer_radius_cm=0.00103
+  wire           : name=sense_r2_c0 role=sense preset=20um_tungsten_0p3um_gold x_cm=-1.3 y_cm=1.3 V=1000 outer_radius_cm=0.00103
+  wire           : name=sense_r2_c1 role=sense preset=20um_tungsten_0p3um_gold x_cm=0 y_cm=1.3 V=1000 outer_radius_cm=0.00103
+  wire           : name=sense_r2_c2 role=sense preset=20um_tungsten_0p3um_gold x_cm=1.3 y_cm=1.3 V=1000 outer_radius_cm=0.00103
+  wire           : name=field_r0_c0 role=field preset=40um_al_ag_idea_field x_cm=-1.95 y_cm=-1.95 V=-300 outer_radius_cm=0.002
+  wire           : name=field_r0_c1 role=field preset=40um_al_ag_idea_field x_cm=-0.65 y_cm=-1.95 V=-300 outer_radius_cm=0.002
+  wire           : name=field_r0_c2 role=field preset=40um_al_ag_idea_field x_cm=0.65 y_cm=-1.95 V=-300 outer_radius_cm=0.002
+  wire           : name=field_r0_c3 role=field preset=40um_al_ag_idea_field x_cm=1.95 y_cm=-1.95 V=-300 outer_radius_cm=0.002
+  wire           : name=field_r1_c0 role=field preset=40um_al_ag_idea_field x_cm=-1.95 y_cm=-0.65 V=-300 outer_radius_cm=0.002
+  wire           : name=field_r1_c1 role=field preset=40um_al_ag_idea_field x_cm=-0.65 y_cm=-0.65 V=-300 outer_radius_cm=0.002
+  wire           : name=field_r1_c2 role=field preset=40um_al_ag_idea_field x_cm=0.65 y_cm=-0.65 V=-300 outer_radius_cm=0.002
+  wire           : name=field_r1_c3 role=field preset=40um_al_ag_idea_field x_cm=1.95 y_cm=-0.65 V=-300 outer_radius_cm=0.002
+  wire           : name=field_r2_c0 role=field preset=40um_al_ag_idea_field x_cm=-1.95 y_cm=0.65 V=-300 outer_radius_cm=0.002
+  wire           : name=field_r2_c1 role=field preset=40um_al_ag_idea_field x_cm=-0.65 y_cm=0.65 V=-300 outer_radius_cm=0.002
+  wire           : name=field_r2_c2 role=field preset=40um_al_ag_idea_field x_cm=0.65 y_cm=0.65 V=-300 outer_radius_cm=0.002
+  wire           : name=field_r2_c3 role=field preset=40um_al_ag_idea_field x_cm=1.95 y_cm=0.65 V=-300 outer_radius_cm=0.002
+  wire           : name=field_r3_c0 role=field preset=40um_al_ag_idea_field x_cm=-1.95 y_cm=1.95 V=-300 outer_radius_cm=0.002
+  wire           : name=field_r3_c1 role=field preset=40um_al_ag_idea_field x_cm=-0.65 y_cm=1.95 V=-300 outer_radius_cm=0.002
+  wire           : name=field_r3_c2 role=field preset=40um_al_ag_idea_field x_cm=0.65 y_cm=1.95 V=-300 outer_radius_cm=0.002
+  wire           : name=field_r3_c3 role=field preset=40um_al_ag_idea_field x_cm=1.95 y_cm=1.95 V=-300 outer_radius_cm=0.002
+  openmp         : enabled
+  n_threads      : 1
+  n_events       : 1
+[field-debug][seed-replay] catalog=/afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_muon_scan_micro/OUT/field_debug/seed_catalog_test/seed_catalog.jsonl total_seeds=100 selected_seeds=1 seed_start_idx=95 seed_count=1
+[field-debug][seed-replay] wrote replay seed headers for 1 selected seeds
+MediumMagboltz::LoadGasFile:
+    Reading file /afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_muon_scan_micro/gas_cache/arco2_85_15.gas.
+    Version 13.
+    Gas composition set to Ar/CO2 (85/15).
+ComponentAnalyticField::AddReadout: Readout group sense_r1_c1 already exists.
+ComponentAnalyticField::AddReadout:
+    Readout group sense_r1_c1 comprises:
+      1 wire
+ComponentAnalyticField::AddReadout: Readout group sense_r0_c0 already exists.
+ComponentAnalyticField::AddReadout:
+    Readout group sense_r0_c0 comprises:
+      1 wire
+ComponentAnalyticField::AddReadout: Readout group sense_r0_c1 already exists.
+ComponentAnalyticField::AddReadout:
+    Readout group sense_r0_c1 comprises:
+      1 wire
+ComponentAnalyticField::AddReadout: Readout group sense_r0_c2 already exists.
+ComponentAnalyticField::AddReadout:
+    Readout group sense_r0_c2 comprises:
+      1 wire
+ComponentAnalyticField::AddReadout: Readout group sense_r1_c0 already exists.
+ComponentAnalyticField::AddReadout:
+    Readout group sense_r1_c0 comprises:
+      1 wire
+ComponentAnalyticField::AddReadout: Readout group sense_r1_c2 already exists.
+ComponentAnalyticField::AddReadout:
+    Readout group sense_r1_c2 comprises:
+      1 wire
+ComponentAnalyticField::AddReadout: Readout group sense_r2_c0 already exists.
+ComponentAnalyticField::AddReadout:
+    Readout group sense_r2_c0 comprises:
+      1 wire
+ComponentAnalyticField::AddReadout: Readout group sense_r2_c1 already exists.
+ComponentAnalyticField::AddReadout:
+    Readout group sense_r2_c1 comprises:
+      1 wire
+ComponentAnalyticField::AddReadout: Readout group sense_r2_c2 already exists.
+ComponentAnalyticField::AddReadout:
+    Readout group sense_r2_c2 comprises:
+      1 wire
+Sensor::AddElectrode:
+    Added readout electrode "sense_r1_c1".
+    All signals are reset.
+Sensor::AddElectrode:
+    Added readout electrode "sense_r0_c0".
+    All signals are reset.
+Sensor::AddElectrode:
+    Added readout electrode "sense_r0_c1".
+    All signals are reset.
+Sensor::AddElectrode:
+    Added readout electrode "sense_r0_c2".
+    All signals are reset.
+Sensor::AddElectrode:
+    Added readout electrode "sense_r1_c0".
+    All signals are reset.
+Sensor::AddElectrode:
+    Added readout electrode "sense_r1_c2".
+    All signals are reset.
+Sensor::AddElectrode:
+    Added readout electrode "sense_r2_c0".
+    All signals are reset.
+Sensor::AddElectrode:
+    Added readout electrode "sense_r2_c1".
+    All signals are reset.
+Sensor::AddElectrode:
+    Added readout electrode "sense_r2_c2".
+    All signals are reset.
+[field-debug][drift-debug] event=0 seed=95 x=0.554592 y=5.46304e-05 z=-1.5264e-05 t=0.0454321 drift_lines_before=0 drift_lines_after=1 produced=1
+[field-debug][drift-export-debug] event=0 seed=95 visible_total_lines=1 requested_new_lines=1 exported_headers=1 exported_points=1898
+[field-debug][merge-debug] endpoint_rows=6 electron_headers=6 path_rows=12 drift_headers=1 drift_points=1898
+Wrote field debug plots to: /afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_muon_scan_micro/OUT/field_debug/seed_replay_from_catalog_test/seed_batches/batch_00095_00095
+[field-job] exit_code=0

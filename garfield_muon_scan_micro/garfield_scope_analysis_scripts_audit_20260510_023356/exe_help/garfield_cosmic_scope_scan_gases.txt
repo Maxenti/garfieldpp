@@ -1,0 +1,22 @@
+Available gas presets:
+  air
+  air_debug
+  air_debugcache
+  ar_co2_70_30_1atm
+  ar_co2_75_25_1atm
+  arco2_70_30
+  arco2_70_30_1atm
+  arco2_70_30_debug
+  arco2_70_30_debugcache
+  arco2_75_25
+  arco2_75_25_1atm
+  arco2_75_25_debug
+  arco2_75_25_debugcache
+  arco2_80_20
+  arco2_85_15
+  arco2_90_10
+  arco2_92_8
+  arco2_93_7
+  arco2_95_5
+  arco2_97_3
+  arco2_98_2

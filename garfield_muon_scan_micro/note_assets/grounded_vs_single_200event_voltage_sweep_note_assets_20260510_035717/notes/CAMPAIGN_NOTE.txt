@@ -1,0 +1,41 @@
+Geometry voltage sweep with 200 complete cosmic events
+======================================================
+
+Date:
+  2026-05-10T03:52:13+02:00
+
+Input event catalogs:
+  /eos/home-c/cglenn/garfield_OUT/cosmic_scope_catalogs/cosmic_scope_catalog_1000events_20260510_024226/first_200_events/filtered_by_event
+
+Output root:
+  /eos/home-c/cglenn/garfield_OUT/cosmic_scope_geometry_compare/geometry_compare_200events_voltage_sweep_macro_20260510_024557
+
+Geometries:
+  grounded-wire geometry = five_wire_basic_25um_carbon_sense
+  single-wire geometry   = single_wire_centered_25um_carbon_fiber
+
+Gas:
+  arco2_85_15
+
+Voltages:
+  sense = 800, 900, 1000, 1100, 1200 V
+  field = 0 V
+
+Track:
+  x0,y0,z0 = 0.0, 0.20, 0.0 cm
+  dx,dy,dz = 1.0, 0.0, 0.0
+  length   = 1.0 cm
+
+Transport:
+  electron-transport-mode = macroscopic
+  waveform CSV disabled
+  event-level replay via seed-catalog-input
+  one Condor job per voltage/geometry/event
+
+Job count:
+  200 events × 2 geometries × 5 voltages = 2000 jobs
+
+Primary summaries:
+  /eos/home-c/cglenn/garfield_OUT/cosmic_scope_geometry_compare/geometry_compare_200events_voltage_sweep_macro_20260510_024557/summary/voltage_sweep_event_level_comparison.csv
+  /eos/home-c/cglenn/garfield_OUT/cosmic_scope_geometry_compare/geometry_compare_200events_voltage_sweep_macro_20260510_024557/summary/voltage_sweep_event_level_ratios.csv
+  /eos/home-c/cglenn/garfield_OUT/cosmic_scope_geometry_compare/geometry_compare_200events_voltage_sweep_macro_20260510_024557/summary/voltage_sweep_aggregate_summary.csv

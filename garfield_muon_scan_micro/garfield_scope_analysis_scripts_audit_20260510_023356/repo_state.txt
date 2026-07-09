@@ -1,0 +1,5 @@
+REPO=/afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_muon_scan_micro
+BUNDLE_TAG=garfield_scope_analysis_scripts_audit_20260510_023356
+DATE=2026-05-10T02:33:56+02:00
+HOST=lxplus988.cern.ch
+PWD=/afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_muon_scan_micro

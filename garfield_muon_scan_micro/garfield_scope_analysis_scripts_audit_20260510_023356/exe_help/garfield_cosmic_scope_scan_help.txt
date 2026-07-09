@@ -1,0 +1,96 @@
+Usage:
+  garfield_cosmic_scope_scan [options]
+
+Options:
+  --geometry <name>             Run one geometry preset. May be repeated.
+  --geometry-name <name>        Alias for --geometry.
+  --gas <name>                  Run one gas preset. May be repeated.
+  --gas-name <name>             Alias for --gas.
+  --gas-file <path>             Explicit .gas file override for macroscopic mode.
+  --voltage-V <V>               Backward-compatible alias for --sense-voltage-V.
+  --sense-voltage-V <V>         Run a single sense-wire voltage point.
+  --field-voltage-V <V>         Apply a fixed voltage to all field wires.
+  --primary-readout-wire-label <name>
+                                Override geometry primary readout wire label.
+  --readout-mode <mode>         Readout contract mode: primary or all.
+  --list-geometries             Print available geometry presets and exit.
+  --list-wires                  Print available wire presets and exit.
+  --list-gases                  Print available gas presets and exit.
+  --list-readout-wires          Print readout-capable wires for selected geometry and exit.
+  --output-root <path>          Output root directory.
+  --voltage-start <V>           Sense-voltage scan start.
+  --voltage-stop <V>            Sense-voltage scan stop.
+  --voltage-step <V>            Sense-voltage scan step.
+  --impact-parameter-cm <cm>    Cosmic-muon impact parameter.
+  --x0-cm <cm>                  Track reference x.
+  --y0-cm <cm>                  Track reference y.
+  --z0-cm <cm>                  Track reference z.
+  --dx <value>                  Track direction x component.
+  --dy <value>                  Track direction y component.
+  --dz <value>                  Track direction z component.
+  --kinetic-energy-eV <eV>      Muon kinetic energy.
+  --muon-plus                   Use mu+ instead of mu-.
+  --track-length-cm <cm>        Requested finite track length.
+  --disable-auto-track-length   Disable automatic safe-length use.
+  --outer-radius-cm <cm>        Override geometry outer grounded radius.
+  --half-length-cm <cm>         Override geometry half-length.
+  --sensor-radius-cm <cm>       Override sensor transverse radius.
+  --disable-explicit-drift-tube Disable explicit grounded outer tube.
+  --disable-weighting-field     Disable weighting-field flag in geometry.
+  --disable-ion-signal          Disable ion component in signal config.
+  --disable-electron-signal     Disable electron component in signal config.
+  --disable-ion-drift           Disable ion drift transport.
+  --disable-trackheed           Disable TrackHeed in config metadata.
+  --disable-avalanche           Disable avalanche transport.
+  --electron-transport-mode <mode>
+                                Electron transport mode: use preset-supported names.
+  --t-start-ns <ns>             Waveform start time.
+  --t-end-ns <ns>               Waveform end time.
+  --t-step-ns <ns>              Waveform sampling step.
+  --direct-image-current-peak-A <A>
+                                Peak direct image-current estimate.
+  --direct-image-current-sigma-ns <ns>
+                                Width of direct image-current estimate.
+  --enable-direct-image-current Enable direct muon image-current estimate.
+  --termination-ohm <ohm>       Scope termination.
+  --bandwidth-Hz <Hz>           Scope analog bandwidth.
+  --noise-rms-V <V>             Scope RMS noise.
+  --minimum-visible-peak-V <V>  Visibility peak threshold.
+  --minimum-visible-snr <x>     Visibility SNR threshold.
+  --add-noise                   Store noisy shaped waveform.
+  --classify-on-raw             Classify visibility on raw voltage instead of shaped.
+  --disable-lowpass             Disable low-pass shaping.
+  --seed <integer>              Random seed for deterministic noise / TrackHeed config.
+  --run-tag <tag>               User tag stored in outputs.
+  --stop-on-error               Abort scan on first error.
+  --no-json                     Do not write JSON summaries.
+  --no-summary-csv              Do not write per-run CSV summaries.
+  --no-waveform-csv             Do not write waveform CSV files.
+  --no-manifest                 Do not append manifest.csv.
+  --debug                       Enable debug flag in run config.
+  --enable-multithreading <bool>
+                                Enable MT engine behavior inside one run.
+  --n-threads <N>               Number of worker threads inside one run.
+  --n-events <N>                Number of independent events inside one run.
+  --mt-chunk-size <N>           Chunk size for internal MT scheduling.
+  --average-events <bool>       Average outputs over internal events.
+
+Seed-catalog / replay options:
+  --seed-catalog-output <path>  Write TrackHeed primary-electron seed catalog.
+  --seed-catalog-input <path>   Replay primary-electron seeds from catalog.
+  --seed-catalog-only           Generate seed catalog and return before signal transport.
+  --seed-start-idx <N>          First flattened catalog seed index to replay.
+  --seed-count <N>              Number of catalog seeds to replay. Use -1 for all remaining.
+
+  --help                        Print this message.
+
+Dynamic geometry pattern supported by presets:
+  idea_cells_<Nx>x<Ny>[_<sense_preset_name>_sense]
+
+Notes:
+  All options also accept --option=value form.
+  Condor single-point mode should use:
+    --geometry-name=<name> --gas-name=<name> --sense-voltage-V=<V> --output-root=<path>
+  Seed-catalog replay is intended to separate primary ionization fluctuations from
+  geometry/readout effects. The engine implementation must support the catalog
+  fields in RunConfig::seed_catalog.

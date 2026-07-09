@@ -1,0 +1,35 @@
+===== git status =====
+ M cglenn.cc
+ M include/types.hh
+ M scripts/condor/run_field_debug_point_job.sh
+ M scripts/condor/submit_field_debug_seed_replay_job.sh
+ M scripts/condor/submit_gas_table_jobs.sh
+ M scripts/condor/submit_idea_response_map_family.sh
+ M scripts/condor/submit_idea_response_map_grid.sh
+ M scripts/plotting/commands.md
+ D scripts/plotting/plot_idea_response_maps.py
+ M scripts/run_idea_response_map.sh
+ M src/field_debug_visualizer.cc
+ M src/garfield_cosmic_scope_scan.cc
+ M src/gas_table_config.cc
+ M src/sim_engine_MT.cc
+?? garfield_scope_analysis_scripts_audit_20260510_023356/
+?? garfield_state_bundle_20260504_175818/
+?? scripts/analysis/plot_idea_response_map.py
+?? scripts/collect/aggregate_idea_response_map_shards.py
+?? scripts/condor/run_cosmic_scope_seed_replay_job.sh
+?? scripts/condor/submit_cosmic_scope_seed_replay_jobs.sh
+?? scripts/plotting/response_map.md
+
+===== git branch =====
+main
+
+===== git log =====
+e8ef941 updated visualization to be 3D in time in a webgl html viewer you can serve from lxplus. Works right after merging the seed batches
+e05def6 Split events into seed catalog step and replay step to introduce multithreading. Seed catalog contains all primary electrons along a track. replay step drifts and avalanches those electrons with seed count being number of seeds each thread/job gets.
+a1d71f3 updated 4/14/2026
+5bffa10 updated averaging and outputs for better debugging of incosistencies between prior runs and new runs and how multiple events per point are handled
+3e91fdd changes
+fa3b46b added multithreading, more visibility scripts and submission scripts.
+9c90c78 macro scans added, untested
+7a76ab1 first commit

@@ -1,0 +1,154 @@
+PWD=/afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_muon_scan_micro
+DATE=Mon May  4 05:58:18 PM CEST 2026
+
+=== git status ===
+ M cglenn.cc
+ M scripts/condor/run_field_debug_point_job.sh
+ M scripts/condor/submit_field_debug_seed_replay_job.sh
+ M scripts/condor/submit_gas_table_jobs.sh
+ M scripts/plotting/commands.md
+ D scripts/plotting/plot_idea_response_maps.py
+ M src/field_debug_visualizer.cc
+ M src/gas_table_config.cc
+?? garfield_state_bundle_20260504_175818/
+?? scripts/analysis/plot_idea_response_map.py
+?? scripts/plotting/response_map.md
+
+=== git branch ===
+* main e8ef941 [origin/main] updated visualization to be 3D in time in a webgl html viewer you can serve from lxplus. Works right after merging the seed batches
+
+=== recent commits ===
+e8ef941 updated visualization to be 3D in time in a webgl html viewer you can serve from lxplus. Works right after merging the seed batches
+e05def6 Split events into seed catalog step and replay step to introduce multithreading. Seed catalog contains all primary electrons along a track. replay step drifts and avalanches those electrons with seed count being number of seeds each thread/job gets.
+a1d71f3 updated 4/14/2026
+5bffa10 updated averaging and outputs for better debugging of incosistencies between prior runs and new runs and how multiple events per point are handled
+3e91fdd changes
+fa3b46b added multithreading, more visibility scripts and submission scripts.
+9c90c78 macro scans added, untested
+7a76ab1 first commit
+
+=== tracked relevant files ===
+cglenn.cc
+chat_handoff_visibility_multigeom.txt
+CMakeLists.txt
+command_cheatsheet.md
+condor/scan_args_arco2_single_wire.txt
+condor/scan_args_arco2.txt
+condor/scan_args_one.txt
+condor/scan_args_small.txt
+condor/scan_args.txt
+context_bundle.txt
+context_field_debug_handoff_full.txt
+context.txt
+docs/garfield/baseline_reference_cell_response.md
+docs/oscilloscope_visibility.md
+docs/outputs.md
+docs/physics_model.md
+docs/visibility_outputs.md
+docs/visibility_scan_plan.md
+garfield_response_map_context.txt
+IDEANextSteps.md
+include/gas_table_config.hh
+include/io.hh
+include/muon_scan_io.hh
+include/muon_scan_presets.hh
+include/muon_scan_types.hh
+include/presets.hh
+include/scope_model.hh
+include/sim_engine.hh
+include/types.hh
+README.md
+scripts/aggregate_visibility_summary.py
+scripts/analysis/build_turnon_audit_csv.py
+scripts/analysis/compare_field_debug_geometries.py
+scripts/analysis/merge_seed_replay_batches.py
+scripts/analysis/plot_field_debug_baseline.py
+scripts/analysis/summarize_field_debug_baseline.py
+scripts/apply_post_wire_models.py
+scripts/archive_run_to_eos.sh
+scripts/build.sh
+scripts/collect/collect_idea_response_map_results.py
+scripts/collect_visibility_results_csv.py
+scripts/collect_visibility_results.py
+scripts/condor/build_gas_table_job.sh
+scripts/condor/run_field_debug_family_grid.sh
+scripts/condor/run_field_debug_point_job.sh
+scripts/condor/run_submit_field_debug.sh
+scripts/condor/run_visibility_point_job.sh
+scripts/condor_single_point_job.sh
+scripts/condor/submit_debug_compare.sh
+scripts/condor/submit_field_debug_family_primary_readout_sweep.sh
+scripts/condor/submit_field_debug_family.sh
+scripts/condor/submit_field_debug_seed_catalog_job.sh
+scripts/condor/submit_field_debug_seed_replay_job.sh
+scripts/condor/submit_gas_table_jobs.sh
+scripts/condor/submit_idea_response_map_family.sh
+scripts/condor/submit_idea_response_map_grid.sh
+scripts/condor/submit_visibility_family_primary_readout_sweep.sh
+scripts/condor/submit_visibility_family.sh
+scripts/condor/submit_visibility_grid.sh
+scripts/extract_visibility_summary.py
+scripts/extract_visibility_thresholds.py
+scripts/make_condor_args.py
+scripts/make_visibility_summary_tables.py
+scripts/merge_eos_manifest_fragments.py
+scripts/plot_compare_waveforms.py
+scripts/plot_memory_diagnosis.py
+scripts/plot_mt_benchmark.py
+scripts/plot_radial_field_crossover.py
+scripts/plot_results.py
+scripts/plot_sweep.py
+scripts/plotting/commands.md
+scripts/plotting/export_avalanche_webgl_scene.py
+scripts/plotting/export_avalanche_webgl_scene_qol.py
+scripts/plotting/jsonl_to_root_avalanche_view.py
+scripts/plotting/make_field_debug_contact_sheets.py
+scripts/plotting/plot_idea_response_maps.py
+scripts/plotting/render_avalanche_3d.py
+scripts/plotting/render_avalanche_jsonl_plotly.py
+scripts/plotting/ROOT_avalanche_view_README.txt
+scripts/plot_visibility_best_field_vs_sense.py
+scripts/plot_visibility_curves.py
+scripts/plot_visibility_family_variant_comparison.py
+scripts/plot_visibility_field_sense_curves.py
+scripts/plot_visibility_field_sense_maps.py
+scripts/plot_visibility_geometry_comparison.py
+scripts/plot_visibility_maps.py
+scripts/plot_visibility_margins.py
+scripts/plot_visibility_ranked_tables.py
+scripts/plot_visibility_summary.py
+scripts/plot_visibility_threshold_surfaces.py
+scripts/postprocess_wire_response.py
+scripts/rank_visibility_configs.py
+scripts/run_air_repeat_block.sh
+scripts/run_gas_cache_build.sh
+scripts/run_idea_response_map.sh
+scripts/run_scan.sh
+scripts/run_sweep.sh
+scripts/run_visibility_scan_by_gas.sh
+scripts/scan_visibility_ensemble.py
+scripts/scan_visibility_grid.py
+scripts/submit_condor_scan.sh
+scripts/updated/plot_visibility_best_field_vs_sense_updated.py
+scripts/updated/plot_visibility_family_variant_comparison_updated.py
+scripts/updated/plot_visibility_field_sense_curves_updated.py
+scripts/updated/plot_visibility_field_sense_maps_updated.py
+scripts/updated/plot_visibility_geometry_comparison_updated.py
+scripts/updated/plot_visibility_summary_updated.py
+src/build_gas_table.cc
+src/field_debug_visualizer.cc
+src/garfield_cosmic_scope_scan.cc
+src/garfield_muon_sweep.cc
+src/gas_table_config.cc
+src/idea_response_map.cc
+src/io.cc
+src/muon_scan_io.cc
+src/muon_scan_presets.cc
+src/post_wire_models.py
+src/presets.cc
+src/scope_model.cc
+src/signal_debug_point.cc
+src/sim_engine.cc
+src/sim_engine_MT.cc
+tools/build_gas_file.cc
+visibility_handoff_context.txt

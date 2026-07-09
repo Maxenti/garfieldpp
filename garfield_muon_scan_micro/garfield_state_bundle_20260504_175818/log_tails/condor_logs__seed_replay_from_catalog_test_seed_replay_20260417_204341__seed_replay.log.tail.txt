@@ -1,0 +1,300 @@
+005 (8855680.051.000) 04/17 20:45:16 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:16, Sys 0 00:00:01  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:16, Sys 0 00:00:01  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	15565  -  Run Bytes Sent By Job
+	13435  -  Run Bytes Received By Job
+	15565  -  Total Bytes Sent By Job
+	13435  -  Total Bytes Received By Job
+	Partitionable Resources :    Usage  Request Allocated 
+	   Cpus                 :        0        3         3 
+	   Disk (KB)            :       56       15      3730 
+	   GPUs                 :                           0 
+	   Memory (MB)          :       25     9000      9000 
+	   TimeExecute (s)      :       48                    
+	   TimeSlotBusy (s)     :       50                    
+
+	Job terminated of its own accord at 2026-04-17T18:45:16Z with exit-code 0.
+...
+006 (8855680.099.000) 04/17 20:45:17 Image size of job updated: 284108
+	4  -  MemoryUsage of job (MB)
+	3896  -  ResidentSetSize of job (KB)
+...
+040 (8855680.099.000) 04/17 20:45:17 Started transferring output files
+...
+040 (8855680.099.000) 04/17 20:45:17 Finished transferring output files
+...
+005 (8855680.099.000) 04/17 20:45:17 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:19, Sys 0 00:00:02  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:19, Sys 0 00:00:02  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	15568  -  Run Bytes Sent By Job
+	13435  -  Run Bytes Received By Job
+	15568  -  Total Bytes Sent By Job
+	13435  -  Total Bytes Received By Job
+	Partitionable Resources :    Usage  Request Allocated 
+	   Cpus                 :        0        3         3 
+	   Disk (KB)            :       58       15      3535 
+	   GPUs                 :                           0 
+	   Memory (MB)          :        4     9000      9000 
+	   TimeExecute (s)      :       39                    
+	   TimeSlotBusy (s)     :       41                    
+
+	Job terminated of its own accord at 2026-04-17T18:45:17Z with exit-code 0.
+...
+006 (8855680.084.000) 04/17 20:45:18 Image size of job updated: 265116
+	1  -  MemoryUsage of job (MB)
+	848  -  ResidentSetSize of job (KB)
+...
+040 (8855680.084.000) 04/17 20:45:18 Started transferring output files
+...
+040 (8855680.084.000) 04/17 20:45:18 Finished transferring output files
+...
+005 (8855680.084.000) 04/17 20:45:18 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:15, Sys 0 00:00:03  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:15, Sys 0 00:00:03  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	15568  -  Run Bytes Sent By Job
+	13435  -  Run Bytes Received By Job
+	15568  -  Total Bytes Sent By Job
+	13435  -  Total Bytes Received By Job
+	Partitionable Resources :    Usage  Request Allocated 
+	   Cpus                 :        0        3         3 
+	   Disk (KB)            :       58       15      3592 
+	   GPUs                 :                           0 
+	   Memory (MB)          :        1     9000      9000 
+	   TimeExecute (s)      :       40                    
+	   TimeSlotBusy (s)     :       42                    
+
+	Job terminated of its own accord at 2026-04-17T18:45:18Z with exit-code 0.
+...
+006 (8855680.096.000) 04/17 20:45:19 Image size of job updated: 277564
+	4  -  MemoryUsage of job (MB)
+	3124  -  ResidentSetSize of job (KB)
+...
+040 (8855680.096.000) 04/17 20:45:19 Started transferring output files
+...
+040 (8855680.096.000) 04/17 20:45:19 Finished transferring output files
+...
+005 (8855680.096.000) 04/17 20:45:19 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:19, Sys 0 00:00:02  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:19, Sys 0 00:00:02  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	15570  -  Run Bytes Sent By Job
+	13435  -  Run Bytes Received By Job
+	15570  -  Total Bytes Sent By Job
+	13435  -  Total Bytes Received By Job
+	Partitionable Resources :    Usage  Request Allocated 
+	   Cpus                 :        0        3         3 
+	   Disk (KB)            :       56       15      3854 
+	   GPUs                 :                           0 
+	   Memory (MB)          :        4     9000      9000 
+	   TimeExecute (s)      :       38                    
+	   TimeSlotBusy (s)     :       40                    
+
+	Job terminated of its own accord at 2026-04-17T18:45:19Z with exit-code 0.
+...
+006 (8855680.091.000) 04/17 20:45:22 Image size of job updated: 268836
+	2  -  MemoryUsage of job (MB)
+	1860  -  ResidentSetSize of job (KB)
+...
+040 (8855680.091.000) 04/17 20:45:22 Started transferring output files
+...
+040 (8855680.091.000) 04/17 20:45:22 Finished transferring output files
+...
+005 (8855680.091.000) 04/17 20:45:22 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:22, Sys 0 00:00:02  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:22, Sys 0 00:00:02  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	15569  -  Run Bytes Sent By Job
+	13435  -  Run Bytes Received By Job
+	15569  -  Total Bytes Sent By Job
+	13435  -  Total Bytes Received By Job
+	Partitionable Resources :    Usage  Request Allocated 
+	   Cpus                 :        0        3         3 
+	   Disk (KB)            :       56       15      3722 
+	   GPUs                 :                           0 
+	   Memory (MB)          :        2     9000      9000 
+	   TimeExecute (s)      :       42                    
+	   TimeSlotBusy (s)     :       44                    
+
+	Job terminated of its own accord at 2026-04-17T18:45:22Z with exit-code 0.
+...
+006 (8855680.089.000) 04/17 20:45:23 Image size of job updated: 274500
+	1  -  MemoryUsage of job (MB)
+	852  -  ResidentSetSize of job (KB)
+...
+040 (8855680.089.000) 04/17 20:45:23 Started transferring output files
+...
+040 (8855680.089.000) 04/17 20:45:23 Finished transferring output files
+...
+005 (8855680.089.000) 04/17 20:45:23 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:18, Sys 0 00:00:01  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:18, Sys 0 00:00:01  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	15569  -  Run Bytes Sent By Job
+	13435  -  Run Bytes Received By Job
+	15569  -  Total Bytes Sent By Job
+	13435  -  Total Bytes Received By Job
+	Partitionable Resources :    Usage  Request Allocated 
+	   Cpus                 :        0        3         3 
+	   Disk (KB)            :       56       15      3893 
+	   GPUs                 :                           0 
+	   Memory (MB)          :        1     9000      9000 
+	   TimeExecute (s)      :       44                    
+	   TimeSlotBusy (s)     :       46                    
+
+	Job terminated of its own accord at 2026-04-17T18:45:23Z with exit-code 0.
+...
+006 (8855680.097.000) 04/17 20:45:23 Image size of job updated: 281068
+	3  -  MemoryUsage of job (MB)
+	2888  -  ResidentSetSize of job (KB)
+...
+040 (8855680.097.000) 04/17 20:45:23 Started transferring output files
+...
+040 (8855680.097.000) 04/17 20:45:23 Finished transferring output files
+...
+005 (8855680.097.000) 04/17 20:45:23 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:24, Sys 0 00:00:01  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:24, Sys 0 00:00:01  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	15567  -  Run Bytes Sent By Job
+	13435  -  Run Bytes Received By Job
+	15567  -  Total Bytes Sent By Job
+	13435  -  Total Bytes Received By Job
+	Partitionable Resources :    Usage  Request Allocated 
+	   Cpus                 :        0        3         3 
+	   Disk (KB)            :       56       15      3658 
+	   GPUs                 :                           0 
+	   Memory (MB)          :        3     9000      9000 
+	   TimeExecute (s)      :       42                    
+	   TimeSlotBusy (s)     :       44                    
+
+	Job terminated of its own accord at 2026-04-17T18:45:23Z with exit-code 0.
+...
+006 (8855680.095.000) 04/17 20:45:23 Image size of job updated: 273772
+	3  -  MemoryUsage of job (MB)
+	2104  -  ResidentSetSize of job (KB)
+...
+040 (8855680.095.000) 04/17 20:45:23 Started transferring output files
+...
+040 (8855680.095.000) 04/17 20:45:23 Finished transferring output files
+...
+005 (8855680.095.000) 04/17 20:45:23 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:20, Sys 0 00:00:02  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:20, Sys 0 00:00:02  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	15566  -  Run Bytes Sent By Job
+	13435  -  Run Bytes Received By Job
+	15566  -  Total Bytes Sent By Job
+	13435  -  Total Bytes Received By Job
+	Partitionable Resources :    Usage  Request Allocated 
+	   Cpus                 :        0        3         3 
+	   Disk (KB)            :       59       15      3557 
+	   GPUs                 :                           0 
+	   Memory (MB)          :        3     9000      9000 
+	   TimeExecute (s)      :       44                    
+	   TimeSlotBusy (s)     :       46                    
+
+	Job terminated of its own accord at 2026-04-17T18:45:23Z with exit-code 0.
+...
+006 (8855680.098.000) 04/17 20:45:28 Image size of job updated: 281192
+	3  -  MemoryUsage of job (MB)
+	2176  -  ResidentSetSize of job (KB)
+...
+040 (8855680.098.000) 04/17 20:45:28 Started transferring output files
+...
+040 (8855680.098.000) 04/17 20:45:28 Finished transferring output files
+...
+005 (8855680.098.000) 04/17 20:45:28 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:25, Sys 0 00:00:01  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:25, Sys 0 00:00:01  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	15568  -  Run Bytes Sent By Job
+	13435  -  Run Bytes Received By Job
+	15568  -  Total Bytes Sent By Job
+	13435  -  Total Bytes Received By Job
+	Partitionable Resources :    Usage  Request Allocated 
+	   Cpus                 :        0        3         3 
+	   Disk (KB)            :       56       15      3755 
+	   GPUs                 :                           0 
+	   Memory (MB)          :        3     9000      9000 
+	   TimeExecute (s)      :       47                    
+	   TimeSlotBusy (s)     :       49                    
+
+	Job terminated of its own accord at 2026-04-17T18:45:28Z with exit-code 0.
+...
+006 (8855680.007.000) 04/17 20:45:29 Image size of job updated: 288296
+	3  -  MemoryUsage of job (MB)
+	2176  -  ResidentSetSize of job (KB)
+...
+040 (8855680.007.000) 04/17 20:45:29 Started transferring output files
+...
+040 (8855680.007.000) 04/17 20:45:29 Finished transferring output files
+...
+005 (8855680.007.000) 04/17 20:45:29 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:29, Sys 0 00:00:02  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:29, Sys 0 00:00:02  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	15563  -  Run Bytes Sent By Job
+	13435  -  Run Bytes Received By Job
+	15563  -  Total Bytes Sent By Job
+	13435  -  Total Bytes Received By Job
+	Partitionable Resources :    Usage  Request Allocated 
+	   Cpus                 :                 3         3 
+	   Disk (KB)            :       48       15      3854 
+	   GPUs                 :                           0 
+	   Memory (MB)          :        3     9000      9000 
+	   TimeExecute (s)      :       48                    
+	   TimeSlotBusy (s)     :       49                    
+
+	Job terminated of its own accord at 2026-04-17T18:45:29Z with exit-code 0.
+...
+006 (8855680.001.000) 04/17 20:45:38 Image size of job updated: 317276
+	133  -  MemoryUsage of job (MB)
+	135688  -  ResidentSetSize of job (KB)
+...
+040 (8855680.001.000) 04/17 20:45:38 Started transferring output files
+...
+040 (8855680.001.000) 04/17 20:45:38 Finished transferring output files
+...
+005 (8855680.001.000) 04/17 20:45:38 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:47, Sys 0 00:00:02  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:47, Sys 0 00:00:02  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	15566  -  Run Bytes Sent By Job
+	13435  -  Run Bytes Received By Job
+	15566  -  Total Bytes Sent By Job
+	13435  -  Total Bytes Received By Job
+	Partitionable Resources :    Usage  Request Allocated 
+	   Cpus                 :        0        3         3 
+	   Disk (KB)            :       56       15      3852 
+	   GPUs                 :                           0 
+	   Memory (MB)          :      133     9000      9000 
+	   TimeExecute (s)      :       57                    
+	   TimeSlotBusy (s)     :       58                    
+
+	Job terminated of its own accord at 2026-04-17T18:45:38Z with exit-code 0.
+...

@@ -1,0 +1,51 @@
+Usage:
+  idea_response_map [options]
+
+Required-ish:
+  --geometry-name <name>         Geometry preset to use.
+  --gas-name <name>              Gas preset name for runtime MediumMagboltz setup.
+  --gas-file <path>              Optional explicit .gas override.
+
+Voltage / field:
+  --sense-voltage-V <V>
+  --field-voltage-V <V>
+  --bfield-list-T <a,b,...>      Example: 0,2
+
+Response-map axes:
+  --r-min-cm <x>
+  --r-max-cm <x>
+  --r-bins <N>
+  --phi-min-deg <x>
+  --phi-max-deg <x>
+  --phi-bins <N>
+  --track-angle-deg-list <a,b,...>
+  --trials-per-bin <N>
+  --sampling-line-length-cm <x>
+
+Seed / runtime controls:
+  --seed-z-cm <x>
+  --seed-energy-eV <x>
+  --seed-dx <x> --seed-dy <x> --seed-dz <x>
+  --rng-seed <int>
+  --dead-region-success-threshold <x>
+
+Runtime gas-table controls when not using --gas-file:
+  --field-grid-min-V-per-cm <x>
+  --field-grid-max-V-per-cm <x>
+  --field-grid-bins <N>
+  --bfield-grid-bins <N>
+  --angle-grid-bins <N>
+  --linear-field-grid           Use linear instead of log grid.
+  --max-electron-energy-eV <x>
+
+Output:
+  --output-root <dir>
+  --run-tag <tag>
+  --write-trial-jsonl
+
+Info:
+  --list-geometries
+  --list-gases
+  --list-wires
+  --debug
+  --help

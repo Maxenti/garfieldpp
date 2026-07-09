@@ -1,0 +1,114 @@
+field_debug_visualizer
+
+Preset-aware Garfield++ field/drift visualization helper aligned with the
+multiwire visibility-scan geometry / voltage conventions.
+
+Required:
+  --gas-file PATH
+
+Preset-driven usage:
+  --geometry-name NAME
+  --sense-voltage-V FLOAT
+  [--field-voltage-V FLOAT]
+  [--primary-readout-wire-label NAME]
+
+Legacy fallback:
+  --voltage-V FLOAT
+  --wire-diameter-um FLOAT
+
+Common options:
+  --gas-name NAME
+  --output-dir DIR
+  --run-tag TAG
+  --outer-radius-cm FLOAT
+  --half-length-cm FLOAT
+  --sensor-radius-cm FLOAT
+  --view-radius-cm FLOAT
+  --n-field-samples INT
+
+Track / source options:
+  --x0-cm FLOAT
+  --y0-cm FLOAT
+  --z0-cm FLOAT
+  --dx FLOAT
+  --dy FLOAT
+  --dz FLOAT
+  --track-length-cm FLOAT
+  --events INT
+  --max-plotted-electrons INT
+  --no-drift-background
+
+Field-line options:
+  --n-field-line-seeds INT
+  --field-line-max-steps INT
+  --field-line-step-cm FLOAT
+
+Radial diagnostic options:
+  --n-radial-samples INT
+  --radial-rmax-cm FLOAT
+  --field-thresholds-kvcm CSV
+  --no-radial-profiles
+
+Threading:
+  --mt
+  --threads INT
+
+Plot toggles:
+  --no-cell
+  --no-equipotentials
+  --no-field-map
+  --no-potential-map
+  --no-field-lines
+  --no-drift-lines
+  --draw-avalanche-lines
+  --max-plotted-avalanche-seeds INT
+
+Single-electron avalanche debug:
+  --single-electron-avalanche
+  --seed-x-cm FLOAT
+  --seed-y-cm FLOAT
+  --seed-z-cm FLOAT
+  --seed-t-ns FLOAT
+  --seed-energy-eV FLOAT
+  --seed-dx FLOAT
+  --seed-dy FLOAT
+  --seed-dz FLOAT
+
+Seed catalog / replay:
+  --seed-catalog-only
+  --seed-catalog-filename NAME
+  --seed-catalog-input PATH
+  --seed-start-idx INT
+  --seed-count INT
+
+Export:
+  --export-avalanche-endpoints
+  --export-avalanche-collisions
+  --export-avalanche-drift-lines
+  --avalanche-endpoints-filename NAME
+  --avalanche-collisions-filename NAME
+  --avalanche-drift-lines-filename NAME
+  --avalanche-drift-line-source micro|micro_physical|drift|both
+      Source for avalanche_drift_lines.jsonl.
+      micro:
+        export AvalancheMicroscopic ViewDrift branch geometry.
+        This reproduces the old static/cumulative avalanche-branch view,
+        but ViewDrift is spatial-only and does not include physical t_ns.
+      micro_physical:
+        export AvalancheMicroscopic stored electron drift-line paths with t_ns.
+        Use this for physical-time WebGL trail animation.
+      drift:
+        export pre-avalanche AvalancheMC drift-only lines.
+      both:
+        export drift-only lines first, then microscopic ViewDrift branch lines.
+      Default: micro.
+  --avalanche-export-micro-only
+
+Misc:
+  --list-geometries
+  --list-wires
+  --list-readout-wires
+  --no-json-summary
+  --interactive
+  --verbose
+  --help

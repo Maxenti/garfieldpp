@@ -1,0 +1,15 @@
+Info in <TCanvas::Print>: png file /afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_muon_scan_micro/OUT/field_debug/seed_replay_from_catalog_test/seed_batches/batch_00056_00056/cell_geometry.png has been created
+Info in <TCanvas::Print>: pdf file /afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_muon_scan_micro/OUT/field_debug/seed_replay_from_catalog_test/seed_batches/batch_00056_00056/cell_geometry.pdf has been created
+Info in <TCanvas::Print>: png file /afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_muon_scan_micro/OUT/field_debug/seed_replay_from_catalog_test/seed_batches/batch_00056_00056/equipotential_contours.png has been created
+Info in <TCanvas::Print>: pdf file /afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_muon_scan_micro/OUT/field_debug/seed_replay_from_catalog_test/seed_batches/batch_00056_00056/equipotential_contours.pdf has been created
+Info in <TCanvas::Print>: png file /afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_muon_scan_micro/OUT/field_debug/seed_replay_from_catalog_test/seed_batches/batch_00056_00056/field_magnitude_log10.png has been created
+Info in <TCanvas::Print>: pdf file /afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_muon_scan_micro/OUT/field_debug/seed_replay_from_catalog_test/seed_batches/batch_00056_00056/field_magnitude_log10.pdf has been created
+Info in <TCanvas::Print>: png file /afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_muon_scan_micro/OUT/field_debug/seed_replay_from_catalog_test/seed_batches/batch_00056_00056/potential_map.png has been created
+Info in <TCanvas::Print>: pdf file /afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_muon_scan_micro/OUT/field_debug/seed_replay_from_catalog_test/seed_batches/batch_00056_00056/potential_map.pdf has been created
+Info in <TCanvas::Print>: png file /afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_muon_scan_micro/OUT/field_debug/seed_replay_from_catalog_test/seed_batches/batch_00056_00056/field_lines.png has been created
+Info in <TCanvas::Print>: pdf file /afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_muon_scan_micro/OUT/field_debug/seed_replay_from_catalog_test/seed_batches/batch_00056_00056/field_lines.pdf has been created
+MediumMagboltz::GetElectronCollisionRate:
+    Rate at 46.6346 eV is not included in the current table.
+    Increasing energy range to 48.9664 eV.
+Info in <TCanvas::Print>: png file /afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_muon_scan_micro/OUT/field_debug/seed_replay_from_catalog_test/seed_batches/batch_00056_00056/electron_avalanche_lines.png has been created
+Info in <TCanvas::Print>: pdf file /afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_muon_scan_micro/OUT/field_debug/seed_replay_from_catalog_test/seed_batches/batch_00056_00056/electron_avalanche_lines.pdf has been created
