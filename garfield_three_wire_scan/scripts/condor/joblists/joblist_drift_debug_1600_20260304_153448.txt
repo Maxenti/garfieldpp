@@ -1,0 +1,1 @@
+/afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_three_wire_scan/build/three_wire_scan 1600 drift_debug_1600_20260304_153448 2 /afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_three_wire_scan/scripts/condor/args/drift_debug_1600_args.txt /eos/user/c/cglenn/FCCWork/garfieldpp/garfield_three_wire_scan/condor_outputs/drift_debug_1600_20260304_153448

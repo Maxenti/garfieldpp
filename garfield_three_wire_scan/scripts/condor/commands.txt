@@ -1,0 +1,141 @@
+/afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_three_wire_scan/
+
+
+  bash scripts/condor/submit_sweep.sh \
+  --exe /afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_three_wire_scan/build/three_wire_scan \
+  --mode 2 \
+  --tag coarse_hv \
+  --argsfile /afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_three_wire_scan/scripts/condor/args/singlee_prod_onevoltage_args.txt \
+  --eos-base /eos/user/c/cglenn/FCCWork/garfieldpp/garfield_three_wire_scan/condor_outputs \
+  --voltages 900,1000,1100,1200,1300,1400,1500,1600,1700,1800,1900,2000
+
+
+
+  bash scripts/condor/submit_sweep.sh \
+  --exe /afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_three_wire_scan/build/three_wire_scan \
+  --mode 2 \
+  --tag zoom_hv \
+  --argsfile /afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_three_wire_scan/scripts/condor/args/singlee_prod_onevoltage_args.txt \
+  --eos-base /eos/user/c/cglenn/FCCWork/garfieldpp/garfield_three_wire_scan/condor_outputs \
+  --voltages 1450,1475,1500,1525,1550,1575,1600,1625,1650,1675,1700
+
+
+
+
+
+
+# tau=10
+bash scripts/condor/submit_sweep.sh \
+  --exe /afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_three_wire_scan/build/three_wire_scan \
+  --mode 2 \
+  --tag tau10 \
+  --argsfile /afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_three_wire_scan/scripts/condor/args/singlee_tau10_args.txt \
+  --eos-base /eos/user/c/cglenn/FCCWork/garfieldpp/garfield_three_wire_scan/condor_outputs \
+  --voltages 1550
+
+# tau=100
+bash scripts/condor/submit_sweep.sh \
+  --exe /afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_three_wire_scan/build/three_wire_scan \
+  --mode 2 \
+  --tag tau100 \
+  --argsfile /afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_three_wire_scan/scripts/condor/args/singlee_tau100_args.txt \
+  --eos-base /eos/user/c/cglenn/FCCWork/garfieldpp/garfield_three_wire_scan/condor_outputs \
+  --voltages 1550
+
+
+  bash scripts/condor/submit_sweep.sh \
+  --exe /afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_three_wire_scan/build/three_wire_scan \
+  --mode 2 \
+  --tag polya_on \
+  --argsfile /afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_three_wire_scan/scripts/condor/args/singlee_polya_on_theta05_args.txt \
+  --eos-base /eos/user/c/cglenn/FCCWork/garfieldpp/garfield_three_wire_scan/condor_outputs \
+  --voltages 1550,1600,1650
+
+
+
+  bash scripts/condor/submit_sweep.sh \
+  --exe /afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_three_wire_scan/build/three_wire_scan \
+  --mode 2 \
+  --tag heavy_polya_t05_threshold \
+  --argsfile /afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_three_wire_scan/scripts/condor/args/heavy_polya_theta05.txt \
+  --eos-base /eos/user/c/cglenn/FCCWork/garfieldpp/garfield_three_wire_scan/condor_outputs \
+  --voltages 1300,1350,1400,1450,1500,1550,1600,1650,1700
+
+
+
+/afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_three_wire_scan/
+
+
+
+
+  bash scripts/condor/submit_sweep.sh \
+  --exe /afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_three_wire_scan/build/three_wire_scan \
+  --mode 2 \
+  --tag heavy_polya_t02 \
+  --argsfile /afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_three_wire_scan/scripts/condor/args/heavy_polya_theta02.txt \
+  --eos-base /eos/user/c/cglenn/FCCWork/garfieldpp/garfield_three_wire_scan/condor_outputs \
+  --voltages 1450,1500,1550,1600
+
+
+
+
+bash scripts/condor/submit_sweep.sh \
+  --exe /afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_three_wire_scan/build/three_wire_scan \
+  --mode 2 \
+  --tag heavy_polya_t10 \
+  --argsfile /afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_three_wire_scan/scripts/condor/args/heavy_polya_theta10.txt \
+  --eos-base /eos/user/c/cglenn/FCCWork/garfieldpp/garfield_three_wire_scan/condor_outputs \
+  --voltages 1450,1500,1550,1600
+
+
+  bash scripts/condor/submit_sweep.sh \
+  --exe /afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_three_wire_scan/build/three_wire_scan \
+  --mode 2 \
+  --tag heavy_polya_t20 \
+  --argsfile /afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_three_wire_scan/scripts/condor/args/heavy_polya_theta20.txt \
+  --eos-base /eos/user/c/cglenn/FCCWork/garfieldpp/garfield_three_wire_scan/condor_outputs \
+  --voltages 1450,1500,1550,1600
+
+
+
+
+  bash scripts/condor/submit_sweep.sh \
+  --exe /afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_three_wire_scan/build/three_wire_scan \
+  --mode 2 \
+  --tag heavy_polya_tau10 \
+  --argsfile /afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_three_wire_scan/scripts/condor/args/heavy_polya_tau10.txt \
+  --eos-base /eos/user/c/cglenn/FCCWork/garfieldpp/garfield_three_wire_scan/condor_outputs \
+  --voltages 1550,1600
+
+bash scripts/condor/submit_sweep.sh \
+  --exe /afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_three_wire_scan/build/three_wire_scan \
+  --mode 2 \
+  --tag heavy_polya_tau100 \
+  --argsfile /afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_three_wire_scan/scripts/condor/args/heavy_polya_tau100.txt \
+  --eos-base /eos/user/c/cglenn/FCCWork/garfieldpp/garfield_three_wire_scan/condor_outputs \
+  --voltages 1550,1600
+
+
+
+  bash scripts/condor/submit_sweep.sh \
+  --exe /afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_three_wire_scan/build/three_wire_scan \
+  --mode 2 \
+  --tag coarse_hv_prod \
+  --argsfile /afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_three_wire_scan/scripts/condor/args/singlee_prod_onevoltage_args.txt \
+  --eos-base /eos/user/c/cglenn/FCCWork/garfieldpp/garfield_three_wire_scan/condor_outputs \
+  --voltages 900,1000,1100,1200,1300,1400,1500,1600,1700,1800,1900,2000
+
+
+
+
+
+
+
+
+
+  coarse_hv_prod_20260303_224639
+
+RUN_TAG_DIR="/eos/user/c/cglenn/FCCWork/garfieldpp/garfield_three_wire_scan/condor_outputs/coarse_hv_prod_20260303_224639"
+xrdfs eosuser.cern.ch ls -R "$RUN_TAG_DIR" | grep -E '\.root$' | sort > root_files.txt
+wc -l root_files.txt
+head -n 10 root_files.txt

@@ -1,0 +1,10 @@
+--dt_ns 0.1 --nbins 4000
+--field_mode sensepos_field0
+--placement drift
+--track_length_cm 1.0 --mean_clusters_per_cm 15
+--e_per_cluster_mode poisson --poisson_mean_e 2
+--track_sigma_y_um 200
+--max_primary_electrons 3000 --max_avalanches 300 --scale_waveform 1
+--save_event_waveforms 2
+--write_shaped 1 --shape_tau_ns 25
+--diag 0

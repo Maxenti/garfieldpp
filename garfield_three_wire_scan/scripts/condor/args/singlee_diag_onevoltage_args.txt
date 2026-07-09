@@ -1,0 +1,6 @@
+--dt_ns 0.1 --nbins 5000
+--field_mode sensepos_field0 --inject_offset_um 50
+--save_event_waveforms 5
+--write_shaped 1 --shape_tau_ns 25
+--diag 1 --diag_cell 1 --diag_potential 1 --diag_efield 1 --diag_drift 1
+--diag_quick_exit 1

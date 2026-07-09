@@ -1,0 +1,1 @@
+--dt_ns 0.1 --nbins 4000 --field_mode sensepos_field0 --placement nearwire --inject_offset_um 50 --mean_clusters_per_cm 20 --e_per_cluster_mode poisson --poisson_mean_e 2 --max_avalanches 200 --save_event_waveforms 5

@@ -1,0 +1,2 @@
+/afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_three_wire_scan/build/three_wire_scan 1600 drift_dbg_20260304_180512 2 scripts/condor/args/drift_debug_twoV.args /eos/user/c/cglenn/FCCWork/garfieldpp/garfield_three_wire_scan/condor_outputs/drift_dbg_20260304_180512
+/afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_three_wire_scan/build/three_wire_scan 1800 drift_dbg_20260304_180512 2 scripts/condor/args/drift_debug_twoV.args /eos/user/c/cglenn/FCCWork/garfieldpp/garfield_three_wire_scan/condor_outputs/drift_dbg_20260304_180512

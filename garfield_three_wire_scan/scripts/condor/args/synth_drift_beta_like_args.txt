@@ -1,0 +1,11 @@
+--dt_ns 0.1 --nbins 5000
+--field_mode sensepos_field0
+--placement drift
+--track_length_cm 2.0 --mean_clusters_per_cm 20
+--e_per_cluster_mode poisson --poisson_mean_e 2
+--track_sigma_y_um 200
+--max_primary_electrons 8000 --max_avalanches 1200 --scale_waveform 1
+--save_event_waveforms 5
+--write_shaped 1 --shape_tau_ns 25
+--diag 1 --diag_cell 1 --diag_potential 1 --diag_efield 1 --diag_drift 1 --diag_profile 0 --diag_signal 0
+--diag_quick_exit 1

@@ -1,0 +1,7 @@
+--placement nearwire --field_mode sensepos_field0 \
+--dt_ns 0.1 --nbins 4000 \
+--track_length_cm 1.0 --mean_clusters_per_cm 5 --e_per_cluster_mode poisson --poisson_mean_e 1 \
+--inject_offset_um 50 \
+--max_primary_electrons 200 --max_avalanches 200 --scale_waveform 0 \
+--write_scope 1 --scope_R_ohm 50 --scope_C_pF 50 --scope_Rleak_ohm 0 --scope_bw_MHz 500 \
+--save_event_waveforms 5

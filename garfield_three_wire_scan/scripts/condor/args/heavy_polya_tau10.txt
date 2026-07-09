@@ -1,0 +1,20 @@
+# heavy_polya_tau10.txt
+# Intention: heavy analysis of shaping dependence (tau=10 ns) with Polya fluctuations.
+# - 2000 waveforms for stable percentiles/probabilities.
+
+--dt_ns 0.1
+--nbins 5000
+
+--field_mode sensepos_field0
+--inject_offset_um 50
+
+--save_event_waveforms 2000
+
+--write_shaped 1
+--shape_tau_ns 10
+
+--shape_use_polya 1
+--shape_polya_theta 0.5
+
+--diag 0
+--diag_quick_exit 0

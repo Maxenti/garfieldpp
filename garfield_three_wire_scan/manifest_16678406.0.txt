@@ -1,0 +1,12 @@
+jobid=16678406.0
+timestamp_utc=2026-03-04T15:39:41Z
+hostname=b9p28p4011.cern.ch
+pwd=/pool/condor/dir_1421556
+exe=/afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_three_wire_scan/build/three_wire_scan
+voltage=1600
+run_tag=drift_debug_1600_20260304_153448
+mode=2
+argsfile=/afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_three_wire_scan/scripts/condor/args/drift_debug_1600_args.txt
+eos_local=/eos/user/c/cglenn/FCCWork/garfieldpp/garfield_three_wire_scan/condor_outputs/drift_debug_1600_20260304_153448
+job_subdir=/eos/user/c/cglenn/FCCWork/garfieldpp/garfield_three_wire_scan/condor_outputs/drift_debug_1600_20260304_153448/job_16678406.0_V_1600
+X509_USER_PROXY=

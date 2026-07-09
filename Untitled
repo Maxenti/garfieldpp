@@ -1,0 +1,3 @@
+cat > "$OUTROOT/ltspice_results/LTSpice_600V_scan/cfdch_${WIRE_TAG}_600V_event0_4x4x4.log" <<'EOF'
+PASTE THE ENTIRE LTSPICE OUTPUT LOG FOR 600V HERE
+EOF

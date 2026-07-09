@@ -1,0 +1,10 @@
+--dt_ns 0.1 --nbins 5000
+--field_mode sensepos_field0
+--placement nearwire --inject_offset_um 50
+--track_length_cm 0.3 --mean_clusters_per_cm 80
+--e_per_cluster_mode poisson --poisson_mean_e 3
+--max_primary_electrons 5000 --max_avalanches 800 --scale_waveform 1
+--save_event_waveforms 5
+--write_shaped 1 --shape_tau_ns 25
+--diag 1 --diag_cell 1 --diag_potential 1 --diag_efield 1 --diag_drift 1 --diag_profile 0 --diag_signal 0
+--diag_quick_exit 1

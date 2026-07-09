@@ -1,0 +1,19 @@
+# singlee_tau100_args.txt
+# Intention: quantify shaping-time dependence at (near-threshold) HV.
+# - Same as production baseline but with tau=100 ns.
+
+--dt_ns 0.1
+--nbins 5000
+
+--field_mode sensepos_field0
+--inject_offset_um 50
+
+--save_event_waveforms 200
+
+--write_shaped 1
+--shape_tau_ns 100
+
+--shape_use_polya 0
+
+--diag 0
+--diag_quick_exit 0

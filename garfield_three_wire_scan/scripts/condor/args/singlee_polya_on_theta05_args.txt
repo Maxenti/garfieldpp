@@ -1,0 +1,20 @@
+# singlee_polya_on_theta05_args.txt
+# Intention: turn on avalanche gain fluctuations (Polya) to see pulse-height spread/tails.
+# - Moderate waveform saving; use heavy_polya_* for 2000-waveform studies.
+
+--dt_ns 0.1
+--nbins 5000
+
+--field_mode sensepos_field0
+--inject_offset_um 50
+
+--save_event_waveforms 500
+
+--write_shaped 1
+--shape_tau_ns 25
+
+--shape_use_polya 1
+--shape_polya_theta 0.5
+
+--diag 0
+--diag_quick_exit 0

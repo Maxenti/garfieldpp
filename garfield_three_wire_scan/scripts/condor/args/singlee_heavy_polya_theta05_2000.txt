@@ -1,0 +1,25 @@
+# Heavy single-electron analysis: Polya ON + lots of per-event waveforms
+# Use for a smaller set of voltages near threshold.
+
+--dt_ns 0.1
+--nbins 5000
+
+--field_mode sensepos_field0
+--inject_offset_um 50
+
+--save_event_waveforms 2000
+
+--write_shaped 1
+--shape_tau_ns 25
+
+# Polya gain fluctuations
+--shape_use_polya 1
+--shape_polya_theta 0.5
+
+# Keep diagnostics off for throughput (turn on in a separate diag args file)
+--diag 0
+--diag_cell 0
+--diag_potential 0
+--diag_efield 0
+--diag_drift 0
+--diag_quick_exit 0

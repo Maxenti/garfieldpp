@@ -1,0 +1,27 @@
+--dt_ns 0.1
+--nbins 5000
+--field_mode sensepos_field0
+--inject_offset_um 50
+
+--write_shaped 1
+--shape_tau_ns 25
+--shape_use_polya 0
+
+--save_event_hists 1
+--save_event_waveforms 1
+
+--diag 1
+--diag_dir diag_scan
+--diag_cell 1
+--diag_potential 0
+--diag_efield 1
+--diag_profile 0
+--diag_drift 1
+--diag_signal 0
+--diag_quick_exit 1
+
+--diag_drift_nseeds 80
+--diag_drift_seed_mode line
+--diag_drift_seed_line_x_um 3000
+--diag_drift_seed_line_ymin_mm -5
+--diag_drift_seed_line_ymax_mm 5

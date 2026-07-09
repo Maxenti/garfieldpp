@@ -1,0 +1,26 @@
+# singlee_prod_onevoltage_args.txt
+# Intention: baseline production sweeps to bracket HV threshold quickly and cheaply.
+# - Moderate event waveform saving for distributions without huge output.
+# - Shaping enabled as oscilloscope proxy.
+# - Polya OFF (baseline); use separate polya args for fluctuation studies.
+# - Diagnostics OFF for throughput; use diag args separately when needed.
+
+--dt_ns 0.1
+--nbins 5000
+
+--field_mode sensepos_field0
+--inject_offset_um 50
+
+--save_event_waveforms 200
+
+--write_shaped 1
+--shape_tau_ns 25
+
+--shape_use_polya 0
+
+--diag 0
+--diag_cell 0
+--diag_potential 0
+--diag_efield 0
+--diag_drift 0
+--diag_quick_exit 0

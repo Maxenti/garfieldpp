@@ -1,0 +1,1 @@
+/afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_three_wire_scan/build/three_wire_scan 1550 tau100_20260303_224558 2 /afs/cern.ch/user/c/cglenn/FCCWork/garfieldpp/garfield_three_wire_scan/scripts/condor/args/singlee_tau100_args.txt /eos/user/c/cglenn/FCCWork/garfieldpp/garfield_three_wire_scan/condor_outputs/tau100_20260303_224558
